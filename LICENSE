@@ -19,3 +19,19 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+### **File 3: `src/__init__.py`**
+```python
+"""
+EEG Cognitive Pipeline
+A Python package for cognitive neuroscience EEG analysis
+Created by Mohammad Mahdi Saeedimehr
+"""
+
+__version__ = "1.0.0"
+__author__ = "Mohammad Mahdi Saeedimehr"
+__email__ = "m.saedemehr@gmail.com"
+
+from .preprocessing import clean_eeg_data, epoch_data
+from .features import extract_band_powers, extract_erp_features
+from .visualization import plot_topomap, plot_erp_comparison

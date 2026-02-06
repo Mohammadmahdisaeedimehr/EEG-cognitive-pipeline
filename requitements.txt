@@ -1,0 +1,16 @@
+# EEG Cognitive Pipeline - Python Dependencies
+# Created by Mohammad Mahdi Saeedimehr
+
+mne==1.6.0
+numpy==1.24.0
+pandas==2.0.0
+matplotlib==3.7.0
+seaborn==0.12.0
+scipy==1.10.0
+scikit-learn==1.3.0
+psychopy==2023.2.3
+jupyter==1.0.0
+ipywidgets==8.0.0
+pyEDFlib==0.1.28
+pingouin==0.5.3
+statsmodels==0.14.0
